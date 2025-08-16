@@ -36,13 +36,19 @@ document.addEventListener('DOMContentLoaded', function() {
     // Optimize performance on mobile
     function optimizeForMobile() {
         if (isMobile()) {
-            // Reduce animation complexity on mobile
+            // Adjust meteor complexity and sizing for mobile
             const meteors = document.querySelectorAll('.falling-star');
             const maxMeteors = window.innerWidth < 480 ? 4 : 6;
             
             meteors.forEach((meteor, index) => {
                 if (index >= maxMeteors) {
                     meteor.style.display = 'none';
+                } else {
+                    // Adjust meteor length for mobile - much shorter and more appropriate
+                    const currentLength = getComputedStyle(meteor).getPropertyValue('--length');
+                    const baseLength = parseInt(currentLength);
+                    const mobileLength = Math.min(baseLength * 0.4, 30); // Cap at 30px for mobile
+                    meteor.style.setProperty('--length', mobileLength + 'px');
                 }
             });
             
