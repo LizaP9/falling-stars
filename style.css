@@ -312,3 +312,181 @@ body {
         font-size: 1rem;
     }
 }
+
+/* Mobile-first responsive design */
+@media (max-width: 1024px) {
+    .content h1 {
+        font-size: 3rem;
+    }
+    
+    .content p {
+        font-size: 1.3rem;
+    }
+}
+
+/* Tablet landscape and mobile landscape */
+@media (max-width: 1024px) and (orientation: landscape) {
+    .content h1 {
+        font-size: 2.8rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .content p {
+        font-size: 1.1rem;
+    }
+    
+    /* Adjust meteor positions for landscape */
+    .falling-star {
+        --length: calc(var(--length) * 0.8);
+    }
+}
+
+/* Mobile portrait */
+@media (max-width: 768px) and (orientation: portrait) {
+    .content h1 {
+        font-size: 2.2rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .content p {
+        font-size: 1rem;
+    }
+    
+    /* Reduce meteor complexity on smaller screens */
+    .falling-star:nth-child(n+8) {
+        display: none;
+    }
+    
+    .falling-star {
+        --length: calc(var(--length) * 0.6);
+    }
+}
+
+/* Mobile landscape - optimized for phones in landscape mode */
+@media (max-width: 768px) and (orientation: landscape) {
+    .content h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .content p {
+        font-size: 1.1rem;
+    }
+    
+    /* Optimize meteor effects for landscape */
+    .falling-star {
+        --length: calc(var(--length) * 0.7);
+    }
+    
+    /* Hide some meteors to improve performance */
+    .falling-star:nth-child(n+10) {
+        display: none;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) and (orientation: portrait) {
+    .content h1 {
+        font-size: 1.8rem;
+        margin-bottom: 0.6rem;
+    }
+    
+    .content p {
+        font-size: 0.9rem;
+    }
+    
+    /* Further reduce meteor complexity */
+    .falling-star:nth-child(n+6) {
+        display: none;
+    }
+    
+    .falling-star {
+        --length: calc(var(--length) * 0.5);
+    }
+}
+
+@media (max-width: 480px) and (orientation: landscape) {
+    .content h1 {
+        font-size: 2rem;
+        margin-bottom: 0.2rem;
+    }
+    
+    .content p {
+        font-size: 0.9rem;
+    }
+    
+    /* Optimize for very small landscape screens */
+    .falling-star:nth-child(n+8) {
+        display: none;
+    }
+    
+    .falling-star {
+        --length: calc(var(--length) * 0.6);
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+    .content h1 {
+        font-size: 1.5rem;
+    }
+    
+    .content p {
+        font-size: 0.8rem;
+    }
+    
+    /* Minimal meteor effects for very small screens */
+    .falling-star:nth-child(n+4) {
+        display: none;
+    }
+    
+    .falling-star {
+        --length: calc(var(--length) * 0.4);
+    }
+}
+
+/* Touch-friendly interactions */
+@media (hover: none) and (pointer: coarse) {
+    .content {
+        /* Ensure content is easily tappable */
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .stars {
+        /* Sharper stars on retina displays */
+        background-size: 100% 100%;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .night-sky {
+        background: 
+            radial-gradient(ellipse at center 30%, rgba(25, 25, 80, 0.4) 0%, transparent 50%),
+            radial-gradient(ellipse at 70% 20%, rgba(40, 20, 60, 0.3) 0%, transparent 40%),
+            radial-gradient(ellipse at 30% 80%, rgba(20, 30, 50, 0.3) 0%, transparent 40%),
+            linear-gradient(135deg, #050510 0%, #151535 25%, #0a0a20 50%, #151535 75%, #050510 100%);
+    }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .falling-star,
+    .falling-star::before,
+    .falling-star::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+    
+    .stars {
+        animation: none;
+    }
+    
+    .content h1 {
+        animation: none;
+    }
+}
