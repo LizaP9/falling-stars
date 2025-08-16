@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meteor Shower - Night Sky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="night-sky">
+        <!-- Realistic constellations -->
+        <div class="stars"></div>
+        
+        <!-- Meteors radiating from around text area - positioned in a ring around the text -->
+        <div class="falling-star" style="--delay: 0s; --duration: 25s; --start-x: 35%; --start-y: 35%; --end-x: 25%; --end-y: 75%; --length: 80px; --angle: 15deg;"></div>
+        <div class="falling-star" style="--delay: 3.5s; --duration: 25s; --start-x: 75%; --start-y: 35%; --end-x: 75%; --end-y: 75%; --length: 100px; --angle: 160deg;"></div>
+        <div class="falling-star" style="--delay: 7.0s; --duration: 25s; --start-x: 35%; --start-y: 65%; --end-x: 25%; --end-y: 25%; --length: 90px; --angle: -35deg;"></div>
+        <div class="falling-star" style="--delay: 10.5s; --duration: 25s; --start-x: 65%; --start-y: 65%; --end-x: 75%; --end-y: 25%; --length: 130px; --angle: -160deg;"></div>
+        <div class="falling-star" style="--delay: 14.0s; --duration: 25s; --start-x: 25%; --start-y: 50%; --end-x: 15%; --end-y: 85%; --length: 85px; --angle: -17deg;"></div>
+        <div class="falling-star" style="--delay: 14.5s; --duration: 25s; --start-x: 26%; --start-y: 47%; --end-x: 15%; --end-y: 85%; --length: 45px; --angle: -15deg;"></div>
+
+        <div class="falling-star" style="--delay: 17.5s; --duration: 25s; --start-x: 75%; --start-y: 50%; --end-x: 85%; --end-y: 110%; --length: 95px; --angle: -170deg;"></div>  
+
+        <!-- Additional meteors for more dynamic effect -->
+        <div class="falling-star" style="--delay: 21.0s; --duration: 25s; --start-x: 45%; --start-y: 30%; --end-x: 35%; --end-y: 70%; --length: 65px; --angle: 60deg;"></div> 
+        <div class="falling-star" style="--delay: 24s; --duration: 25s; --start-x: 65%; --start-y: 26%; --end-x: 65%; --end-y: 70%; --length: 55px; --angle: 145deg;"></div>
+        <!-- <div class="falling-star" style="--delay: 2.0s; --duration: 4.3s; --start-x: 45%; --start-y: 70%; --end-x: 35%; --end-y: 30%; --length: 80px; --angle: -20deg;"></div> -->
+        <!-- <div class="falling-star" style="--delay: 2.8s; --duration: 4.2s; --start-x: 55%; --start-y: 70%; --end-x: 65%; --end-y: 30%; --length: 90px; --angle: 25deg;"></div> -->
+        
+        <!-- Content -->
+        <div class="content">
+            <h1>Falling Stars</h1>
+            <p>Make a wish upon a falling star...</p>
+        </div>
+    </div>
+</body>
+</html>
